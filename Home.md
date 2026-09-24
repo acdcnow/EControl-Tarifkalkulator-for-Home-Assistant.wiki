@@ -74,7 +74,7 @@ in the **[README](https://github.com/acdcnow/EControl-Tarifkalkulator-for-Home-A
 
 | Integration | Home Assistant | Python | Documentation |
 | :--- | :--- | :--- | :--- |
-| 1.0.0 (branch `main`) | **2026.9.3** or newer | ≥ 3.14 (requirement of Home Assistant) | This wiki |
+| 1.0.1 (branch `main`) | **2026.9.3** or newer | ≥ 3.14 (requirement of Home Assistant) | This wiki |
 
 ## Repository map
 

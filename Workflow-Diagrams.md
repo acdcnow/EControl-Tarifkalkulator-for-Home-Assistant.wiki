@@ -1,7 +1,7 @@
 # Workflow Diagrams
 
 **Integration:** E-Control Tarifkalkulator for Home Assistant
-**Version:** 1.0.0
+**Version:** 1.0.1
 
 The behaviour of the integration over time: setup, the update cycle, an options
 change and every failure path.

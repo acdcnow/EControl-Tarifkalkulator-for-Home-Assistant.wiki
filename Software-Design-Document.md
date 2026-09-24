@@ -2,7 +2,7 @@
 
 **Integration:** E-Control Tarifkalkulator for Home Assistant
 **Domain:** `econtrol`
-**Version:** 1.0.0
+**Version:** 1.0.1
 **Target:** Home Assistant 2026.9.3 or newer
 
 The *why* is in the [Architecture Design Document](Architecture-Design-Document),
